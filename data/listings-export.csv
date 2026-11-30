@@ -1,5 +1,5 @@
 name,location,address,price,quantity,beds,status,income_min,income_max,listed_at,open_on,close_on,source,link
-35 / 36 Park Street,Monaghan - Monaghan,"35 / 36 Park Street, Monaghan, Co. Monaghan, Ireland",673,16,1-2,opening soon,,,17/11/2026,,,affordablehomes,https://newstarterhomes.ie/rent/parkstreet/
+35 / 36 Park Street,Monaghan - Monaghan,"35 / 36 Park Street, Monaghan, Co. Monaghan, Ireland",673,16,1-2,open,,,17/11/2026,30/11/2026,11/12/2026,affordablehomes,https://newstarterhomes.ie/rent/parkstreet/
 Airton Plaza,Dublin - Belgard Road,"Airton Plaza, Belgard Road, Co. Dublin, Ireland",1715,20,2,closed,,,07/05/2025,07/05/2025,21/05/2025,affordablehomes,https://newstarterhomes.ie/rent/airton-plaza-4/
 Airton Plaza,Dublin - Belgard Road,"Airton Plaza, Belgard Road, Co. Dublin, Ireland",1400,19,1,closed,,,11/04/2025,16/04/2025,30/04/2025,affordablehomes,https://newstarterhomes.ie/rent/airton-plaza-0425/
 Airton Plaza,Dublin - Belgard Road,"Airton Plaza, Belgard Road, Co. Dublin, Ireland",1715,90,2,closed,,,15/01/2025,15/01/2025,29/01/2025,affordablehomes,https://newstarterhomes.ie/rent/airton-plaza-2/
@@ -139,7 +139,7 @@ Folkstown Park,Dublin - Balbriggan,"Folkstown Park, Balbriggan, Co. Dublin, Irel
 "Fontenoy Place, Strand Road, Bray Co Wicklow",Wicklow - Bray,"Fontenoy Place, Strand Road, Bray Co Wicklow, Bray, Co. Wicklow, Ireland",1339,28,1-3,closed,,,16/09/2025,24/09/2025,01/10/2025,affordablehomes,https://newstarterhomes.ie/rent/fontenoyplace/
 Foxwood Barn,Dublin - Citywest,"Foxwood Barn, Citywest, Co. Dublin, Ireland",1423,1,1,closed,,,21/11/2025,18/11/2025,25/11/2025,affordablehomes,https://newstarterhomes.ie/rent/foxwoodbarn2/
 Foxwood Barn,Dublin - Citywest,"Foxwood Barn, Citywest, Co. Dublin, Ireland",1395,28,1-3,closed,,,21/08/2024,,04/09/2024,affordablehomes,https://newstarterhomes.ie/rent/foxwood-barn/
-Foxwood Barn,Dublin - D24 Citywest,"Foxwood Barn, Citywest, Co. Dublin 24, Co. Dublin, Ireland",1395,1,1,open,,,25/11/2026,24/11/2026,30/11/2026,affordablehomes,https://newstarterhomes.ie/rent/foxwoodbarn3/
+Foxwood Barn,Dublin - D24 Citywest,"Foxwood Barn, Citywest, Co. Dublin 24, Co. Dublin, Ireland",1395,1,1,closed,,,25/11/2026,24/11/2026,30/11/2026,affordablehomes,https://newstarterhomes.ie/rent/foxwoodbarn3/
 Foxwood Barn,Dublin - Citywest,"Foxwood Barn, Citywest, Dublin, Ireland",1395,,1-2,closed,,,,,,tuath,https://tuathhousing.ie/properties/foxwood-barn/
 "Foxwood Barn, Citywest",Dublin - Citywest,"Foxwood Barn, Citywest, Co. Dublin, Ireland",1745,1,3,closed,,,13/08/2025,13/08/2025,25/08/2025,affordablehomes,https://newstarterhomes.ie/rent/foxwoodbarn/
 "Foxwood Barn, Citywest",Dublin - Citywest,"Foxwood Barn, Citywest, Co. Dublin, Ireland",1395,139,1-2,closed,,,09/06/2025,09/06/2025,23/06/2025,affordablehomes,https://newstarterhomes.ie/rent/foxwood-barn-2/
@@ -265,7 +265,7 @@ Robinrath Green,Meath - Navan,"Robinrath Green, Navan, Co. Meath, Ireland",1270,
 Robinrath Green,Ireland - Meath,"Robinrath Green, Navan, Meath, Ireland",1270,,2-3,closed,,,,,,tuath,https://tuathhousing.ie/properties/robinrath-green/
 Semple Woods,Dublin - Donabate,"Semple Woods, Donabate, Co. Dublin, Ireland",1327,77,1-2,closed,,,27/06/2025,26/06/2025,11/07/2025,affordablehomes,https://newstarterhomes.ie/rent/semple-woods-0625/
 Semple Woods,Dublin - Donabate,"Semple Woods, Donabate, Co. Dublin, Ireland",1625,9,3,closed,,,12/01/2023,,21/01/2023,affordablehomes,https://newstarterhomes.ie/rent/semple-woods/
-Semple Woods,Dublin - Donabate,"Semple Woods, Donabate, Co. Dublin, Ireland",1327,1,1,open,,,25/11/2026,23/11/2026,30/11/2026,affordablehomes,https://newstarterhomes.ie/rent/semplewoods2/
+Semple Woods,Dublin - Donabate,"Semple Woods, Donabate, Co. Dublin, Ireland",1327,1,1,closed,,,25/11/2026,23/11/2026,30/11/2026,affordablehomes,https://newstarterhomes.ie/rent/semplewoods2/
 Semple Woods,Dublin - Donabate,"Semple Woods, Donabate, Co. Dublin, Ireland",1327,,1-2,closed,,,,,,tuath,https://tuathhousing.ie/properties/semple-woods/
 Seven Mills,Ireland,"Seven Mills, Ireland",1836,,1-3,closed,,,,,,respond,https://www.respond.ie/properties/seven-mills-3/
 Seven Mills,Ireland,"Seven Mills, Ireland",1644,,2-3,closed,,,,,,respond,https://www.respond.ie/properties/seven-mills/
